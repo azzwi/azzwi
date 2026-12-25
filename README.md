@@ -1,8 +1,5 @@
-<h1 align="center">Mmustafa Azzwai</h1>
-
 <p align="center">
-  <strong>ARTIFICIAL INTELLIGENCE · CYBERSECURITY · ARABIC-FIRST SYSTEMS</strong><br>
-  Baghdad, Iraq
+  <img src="assets/profile-banner.svg" alt="Mmustafa Azzwai — AI, cybersecurity, and Arabic-first systems" width="100%" />
 </p>
 
 <p align="center">
