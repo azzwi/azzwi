@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title description">
+  <title id="title">Mmustafa Azzwai — AI and cybersecurity</title>
+  <desc id="description">A navy and cyan profile banner with a shield and circuit traces.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071426"/>
+      <stop offset="1" stop-color="#0b233b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#7dd3fc" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#grid)"/>
+  <circle cx="990" cy="160" r="230" fill="url(#glow)"/>
+  <g fill="none" stroke="#67e8f9" stroke-opacity="0.34" stroke-width="2">
+    <path d="M820 68h150v44h88"/><path d="M862 250h125v-42h120"/>
+    <path d="M1020 150h100v-36h40"/><path d="M1104 193h45v44h38"/>
+    <path d="M930 40v35h72"/><path d="M980 280v-22h120"/>
+  </g>
+  <g fill="#67e8f9" fill-opacity="0.8">
+    <circle cx="1058" cy="112" r="4"/><circle cx="1107" cy="208" r="4"/>
+    <circle cx="1002" cy="75" r="4"/><circle cx="1100" cy="258" r="4"/>
+  </g>
+  <g transform="translate(930 76)">
+    <circle cx="72" cy="84" r="70" fill="#071426" fill-opacity="0.5" stroke="#67e8f9" stroke-opacity="0.35"/>
+    <path d="M72 30 112 45v35c0 29-17 51-40 64C49 131 32 109 32 80V45z" fill="#0b233b" stroke="url(#accent)" stroke-width="3"/>
+    <path d="m54 82 13 13 25-29" fill="none" stroke="#a5f3fc" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <rect x="72" y="84" width="4" height="148" rx="2" fill="url(#accent)"/>
+  <text x="100" y="105" fill="#67e8f9" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3">AZZWI  /  PROFILE</text>
+  <text x="98" y="166" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="700">Mmustafa Azzwai</text>
+  <text x="100" y="207" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="19" letter-spacing="1.2">AI  ·  CYBERSECURITY  ·  ARABIC-FIRST SYSTEMS</text>
+  <text x="100" y="262" fill="#67e8f9" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="3">BAGHDAD, IRAQ</text>
+</svg>
